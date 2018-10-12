@@ -10,6 +10,8 @@ Welcome to the entry_point_2019 wiki!
   + Rspecの導入(#7)
   + Rubocopの導入(#9)
   + CircleCIの環境設定(#11)
-+ HerokuへDockerでDeployする(#5)
-  + ローカル環境からHerokuへDeploy
-  + CircleCIからHerokuへDeploy
++ ~~~HerokuへDockerでDeployする(#5)~~~
+  + ~~~ローカル環境からHerokuへDeploy~~~
+  + ~~~CircleCIからHerokuへDeploy~~~
++ node環境の構築
++ GitHubからHerokuにデプロイする
